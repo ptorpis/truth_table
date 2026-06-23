@@ -1,13 +1,6 @@
 # truth-table
 
 A small command-line tool that prints the truth table for a propositional logic expression.
-case BinaryOp(op, left, right):
-    l = self._eval(left, env)
-    r = self._eval(right, env)
-    match op:
-        case Operator.AND: return l and r
-        case Operator.OR:  return l or r
-        case Operator.XOR: return l != r        # xor on bools is just !=
 
 ## Usage
 
@@ -45,8 +38,6 @@ $ uv run truth_table.py "a & b"
  F │ F │  F
 ```
 
-## Development
+## AI usage
 
-```sh
-uv run pytest
-```
+The main tool was hand-written, the auxiliary stuff like the test file and the readme was made with Claude Code.
