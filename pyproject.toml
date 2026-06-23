@@ -1,0 +1,15 @@
+[project]
+name = "truth-table"
+version = "0.1.0"
+description = "Generate the truth table for a propositional logic expression"
+readme = "README.md"
+authors = [
+    { name = "ptorpis", email = "ptorpis@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
